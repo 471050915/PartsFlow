@@ -1,0 +1,155 @@
+:root {
+  --el-color-primary: #223963;
+  --el-color-primary-light-3: #647492;
+  --el-color-primary-light-5: #909cb1;
+  --el-color-primary-light-7: #bcc3d0;
+  --el-color-primary-light-8: #d2d7e0;
+  --el-color-primary-light-9: #e8ebef;
+  --el-color-primary-dark-2: #1b2e4f;
+  --pf-navy: #223963;
+  --pf-ink: #1b2b47;
+  --pf-sidebar-bg: #223963;
+  --pf-sidebar-active: #ffffff;
+  --pf-page-bg: #f4f6f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  font-family: 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--pf-page-bg);
+  color: #303133;
+}
+
+.pf-page {
+  padding: 14px 16px 24px;
+}
+
+.pf-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pf-card + .pf-card {
+  margin-top: 12px;
+}
+
+.pf-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.pf-toolbar .spacer {
+  flex: 1;
+}
+
+.pf-page-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.pf-muted {
+  color: #909399;
+  font-size: 12px;
+}
+
+.pf-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.el-table th.el-table__cell {
+  background: #f7f8fa !important;
+  color: #606266;
+  font-weight: 600;
+}
+
+.el-table .cell {
+  line-height: 1.4;
+}
+
+.pf-picker-trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  cursor: pointer;
+  color: #303133;
+}
+
+.pf-picker-trigger:hover {
+  color: var(--el-color-primary);
+}
+
+.pf-picker-placeholder {
+  color: #a8abb2;
+}
+
+.pf-picker-selected {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf-amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-link {
+  color: var(--el-color-primary);
+  cursor: pointer;
+}
+
+.pf-link:hover {
+  text-decoration: underline;
+}
+
+.pf-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pf-stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fff;
+}
+
+.pf-stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.pf-stat-label {
+  color: #909399;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.pf-log-time {
+  color: #909399;
+  font-size: 12px;
+}

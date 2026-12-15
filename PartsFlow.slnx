@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PartsFlow.Api/PartsFlow.Api.csproj" />
+    <Project Path="src/PartsFlow.Application/PartsFlow.Application.csproj" />
+    <Project Path="src/PartsFlow.Domain/PartsFlow.Domain.csproj" />
+    <Project Path="src/PartsFlow.Infrastructure/PartsFlow.Infrastructure.csproj" />
+  </Folder>
+</Solution>

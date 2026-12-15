@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Frontend
+node_modules/
+web/dist/
+src/PartsFlow.Api/wwwroot/
+
+# Local secrets / config
+appsettings.Development.json
+appsettings.*.Local.json
+.env
+.env.*
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
